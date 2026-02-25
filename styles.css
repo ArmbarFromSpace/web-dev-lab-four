@@ -1,0 +1,79 @@
+.container div,
+.container2 div,
+.container3 div {
+  height: 50px;
+  background-color: #f1f1f1;
+}
+
+.container {
+  display: flex;
+  background-color: DodgerBlue;
+  padding: 10px;
+  border: 10px solid greenyellow;
+  justify-content: space-evenly;
+  gap: 12px;
+}
+
+.container div {
+  flex-grow: 1;
+  border: 2px solid #333;
+}
+
+.container2 {
+  display: flex;
+  background-color: DodgerBlue;
+  padding: 10px 10px 10px 10px;
+  border: 10px solid greenyellow;
+  justify-content: center;
+  gap: 12px;
+}
+
+.container2 div {
+  flex-grow: 1;
+  border: 2px solid #333;
+}
+
+.container3 {
+  display: flex;
+  background-color: DodgerBlue;
+  border: 10px solid greenyellow;
+  padding: 12px;
+  gap: 12px;
+}
+
+.container3 div {
+  border: 2px solid #333;
+  flex: 1;
+}
+
+.container3 div:first-child {
+  flex: 2;
+}
+
+.container4 {
+  border: 10px solid greenyellow;
+}
+.four {
+  display: flex;
+  background-color: dodgerblue;
+  height: 50px;
+  gap: 12px;
+  padding: 12px 12px 6px 12px;
+}
+.four div {
+  background-color: #f1f1f1;
+  flex-grow: 1;
+  border: 2px solid #333;
+}
+
+.footer {
+  background-color: dodgerblue;
+  height: 50px;
+  padding: 6px 12px 12px 12px;
+}
+
+.footer div {
+  border: 2px solid #333;
+  background-color: #f1f1f1;
+  height: 50px;
+}
